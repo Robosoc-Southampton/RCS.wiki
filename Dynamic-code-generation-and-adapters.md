@@ -29,3 +29,10 @@ The reason the controllers that are generated don't directly do bluetooth is, pa
 ```bash
 rcs-bluetooth-adapter 1234 00:0a:95:9d:68:16
 ```
+
+## Summary
+
+* Generate dynamic Arduino code using `rcs-gen` without the `-s` parameter.
+* Generate controller code using `rcs-genc` with a language of your choice.
+* Run an adapter like `rcs-bluetooth-adapter`
+* Use the generated controller code in your own code to control a robot using a nice API.
